@@ -5,14 +5,14 @@ config() {
 
   target=i686-pc-os2-emx
 
-  export CFLAGS=-Wno-error=incompatible-pointer-types
   export LDFLAGS="-Zhigh-mem -Wl,-static"
 
   opts="
     --prefix=/@unixroot/usr/local
     --disable-shared
     --enable-static
-    --enable-nasm
+    --disable-dynamic-frontends
+    --disable-hardening
 "
 
   crossopts="
